@@ -1,6 +1,8 @@
 # Compilation
-Uncomment the `-DFOF` flag in `paratreet/src/Makefile`
-Recompile Paratreet and files in `paratreet/examples` directory, or optionally just compile FoF with `make FoFApp`
+Uncomment the `-DFOF` option in both `paratreet/src/Makefile` and `paratreet/examples/Makefile`
+After uncommenting the FOF option, recompile `paratreet/src`. Compile FoF using `make FoFApp` in the `paratreet/examples` directory. Note that `make` (using the make all rule) will not compile FoF by default and FoF needs to be compiled separately using `make FoFApp`.
+
+Note that attempting to compile FoF without the `FOF` option enabled will result in failure.
 
 # Usage
 
