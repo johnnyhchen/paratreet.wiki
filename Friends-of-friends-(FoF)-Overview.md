@@ -1,4 +1,6 @@
 # Compilation
+Ensure unionfind lib and prefix lib (included with unionfind) are compiled
+
 Uncomment the `-DFOF` option in both `paratreet/src/Makefile` and `paratreet/examples/Makefile`
 After uncommenting the FOF option, recompile `paratreet/src`. Compile FoF using `make FoFApp` in the `paratreet/examples` directory. Note that `make` (using the make all rule) will not compile FoF by default and FoF needs to be compiled separately using `make FoFApp`.
 
