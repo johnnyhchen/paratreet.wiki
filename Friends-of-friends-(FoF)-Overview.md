@@ -11,3 +11,7 @@ Called in FoF.C::postTraversalFn
 * `prune_components` (broadcast to libProxy)
 * `getConnectedComponents` (labeling function in Partition.h, does not call a unionFindLib function)
 * `outputParticleAccelerations` (a Writer.C function we have tweaked to also output FoF group numbers, does not call unionFindLib)
+
+See code for documentation on each function's API
+
+# Change log
