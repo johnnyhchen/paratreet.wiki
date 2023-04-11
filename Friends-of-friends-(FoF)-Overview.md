@@ -1,3 +1,6 @@
+# Dependencies
+This implementation of FoF depends on the union find library developed by @UIUC-PPL. The default union find algorithm used for this FoF has the ANCHOR_ALGO disabled by default (compile accordingly). This is a future improvement to be made: to integrate the anchor algo version of unionfind with FoF.
+
 # Compilation
 Ensure unionfind lib and prefix lib (included with unionfind) are compiled
 
